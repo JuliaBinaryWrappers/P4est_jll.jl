@@ -1,7 +1,6 @@
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "85141c59c145168ae3362bf3076f1af2413854d7"
-lazy = true
 mpi = "mpiabi"
 os = "macos"
 
@@ -11,7 +10,6 @@ os = "macos"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "1c2d3aadfb8c43cb3424e5aab538e6d3ccf38ba8"
-lazy = true
 mpi = "mpich"
 os = "macos"
 
@@ -21,7 +19,6 @@ os = "macos"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "e951e93b68493eb2af6182e065cde8ef16429bf2"
-lazy = true
 mpi = "mpitrampoline"
 os = "macos"
 
@@ -31,7 +28,6 @@ os = "macos"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "e466d4e05015acd6b8bc2ad0082a8335b7c36ce0"
-lazy = true
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
@@ -42,7 +38,6 @@ os = "linux"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "57760e13a730407150a9e27147c7a1c66af38d1b"
-lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
@@ -53,7 +48,6 @@ os = "linux"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "4aa5343e750430182cad6047e000e0ddef65f374"
-lazy = true
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
@@ -64,7 +58,6 @@ os = "linux"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "972710481ed92748eb18ef6284b4c9d9208bbfe3"
-lazy = true
 libc = "musl"
 mpi = "mpiabi"
 os = "linux"
@@ -75,7 +68,6 @@ os = "linux"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "aba9c99b180e527a79d70261642f04dab730eca4"
-lazy = true
 libc = "musl"
 mpi = "mpich"
 os = "linux"
@@ -86,7 +78,6 @@ os = "linux"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "ea742762c5a2a1de5cea75e0493c2f617da7c1c4"
-lazy = true
 mpi = "mpiabi"
 os = "freebsd"
 
@@ -96,7 +87,6 @@ os = "freebsd"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "da5f408e5cca9bce3ae4502703f6ed880f6c1917"
-lazy = true
 mpi = "mpich"
 os = "freebsd"
 
@@ -106,7 +96,6 @@ os = "freebsd"
 [[P4est]]
 arch = "aarch64"
 git-tree-sha1 = "9287afc5f6417fe6fdadcb5dff69a787e3d731e3"
-lazy = true
 mpi = "mpitrampoline"
 os = "freebsd"
 
@@ -117,7 +106,6 @@ os = "freebsd"
 arch = "armv6l"
 call_abi = "eabihf"
 git-tree-sha1 = "6c61e15426bbff4a4c7e5ca09c54ae74a0ea2a80"
-lazy = true
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
@@ -129,7 +117,6 @@ os = "linux"
 arch = "armv6l"
 call_abi = "eabihf"
 git-tree-sha1 = "1792da529eb13d5f9b28c8bca176c278425d3b5d"
-lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
@@ -141,7 +128,6 @@ os = "linux"
 arch = "armv6l"
 call_abi = "eabihf"
 git-tree-sha1 = "fb74bb392b70c400b8c84305f800d20ae9d7668e"
-lazy = true
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
@@ -153,7 +139,6 @@ os = "linux"
 arch = "armv6l"
 call_abi = "eabihf"
 git-tree-sha1 = "b0510645e4685a4fe7785541ba6953398dfd0ca0"
-lazy = true
 libc = "musl"
 mpi = "mpiabi"
 os = "linux"
@@ -165,7 +150,6 @@ os = "linux"
 arch = "armv6l"
 call_abi = "eabihf"
 git-tree-sha1 = "a7c313821ce0e9bb9cbd81602bb33408821406f4"
-lazy = true
 libc = "musl"
 mpi = "mpich"
 os = "linux"
@@ -177,7 +161,6 @@ os = "linux"
 arch = "armv7l"
 call_abi = "eabihf"
 git-tree-sha1 = "cb19a9e8d69d0aef6882210a46672ab27bb67af6"
-lazy = true
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
@@ -189,7 +172,6 @@ os = "linux"
 arch = "armv7l"
 call_abi = "eabihf"
 git-tree-sha1 = "25521ca28c0372e4b3f9261134a7674b1ee51562"
-lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
@@ -201,7 +183,6 @@ os = "linux"
 arch = "armv7l"
 call_abi = "eabihf"
 git-tree-sha1 = "a3a6d460b930d814dcc8295a1ec22ac2ecaf3621"
-lazy = true
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
@@ -213,7 +194,6 @@ os = "linux"
 arch = "armv7l"
 call_abi = "eabihf"
 git-tree-sha1 = "6aa8f58b48661862326ba0bb13ac5cf7a3f66b60"
-lazy = true
 libc = "musl"
 mpi = "mpiabi"
 os = "linux"
@@ -225,7 +205,6 @@ os = "linux"
 arch = "armv7l"
 call_abi = "eabihf"
 git-tree-sha1 = "7ea1688041e1f666ba802b7343776e5d8565f46f"
-lazy = true
 libc = "musl"
 mpi = "mpich"
 os = "linux"
@@ -235,19 +214,17 @@ os = "linux"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.armv7l-linux-musleabihf-mpi+mpich.tar.gz"
 [[P4est]]
 arch = "i686"
-git-tree-sha1 = "2a4d6ae1330390306c9817f1c36343e5625667e0"
-lazy = true
+git-tree-sha1 = "e138b6557a1c88898178ac0da7796dba54277e40"
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
 
     [[P4est.download]]
-    sha256 = "593a4605dc12328cbce1951f98e960f32c3bef29c050674c8334c5bc1774e174"
+    sha256 = "d56b8b244876e1b63b0585304fc4af1a6f70ca5ae9995b8d1abd45ece872603f"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.i686-linux-gnu-mpi+mpiabi.tar.gz"
 [[P4est]]
 arch = "i686"
 git-tree-sha1 = "5d7c37eb86098cd28160ed0ab443b41ef9868442"
-lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
@@ -258,7 +235,6 @@ os = "linux"
 [[P4est]]
 arch = "i686"
 git-tree-sha1 = "97d984448af82ebf5de6f7a303ae3f048c4f6fcf"
-lazy = true
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
@@ -269,7 +245,6 @@ os = "linux"
 [[P4est]]
 arch = "i686"
 git-tree-sha1 = "70b65e0e1db3d24993e9f8ff48ed069ca4678d56"
-lazy = true
 libc = "musl"
 mpi = "mpiabi"
 os = "linux"
@@ -280,7 +255,6 @@ os = "linux"
 [[P4est]]
 arch = "i686"
 git-tree-sha1 = "9f9b2754c7b68cac100bd0f1a26adb32793eab7b"
-lazy = true
 libc = "musl"
 mpi = "mpich"
 os = "linux"
@@ -291,7 +265,6 @@ os = "linux"
 [[P4est]]
 arch = "powerpc64le"
 git-tree-sha1 = "1976260b40e199b63707004e40bd07a411a1ef16"
-lazy = true
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
@@ -302,7 +275,6 @@ os = "linux"
 [[P4est]]
 arch = "powerpc64le"
 git-tree-sha1 = "c5785eff7bf933818eec7cb23c60ec5610f45bcf"
-lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
@@ -313,7 +285,6 @@ os = "linux"
 [[P4est]]
 arch = "powerpc64le"
 git-tree-sha1 = "b60b35c89fce09a9e7726e84ab81abad508f7e15"
-lazy = true
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
@@ -324,7 +295,6 @@ os = "linux"
 [[P4est]]
 arch = "riscv64"
 git-tree-sha1 = "2ebb76b20a012a6545d5f3988742cc9fbe34501f"
-lazy = true
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
@@ -335,7 +305,6 @@ os = "linux"
 [[P4est]]
 arch = "riscv64"
 git-tree-sha1 = "bc270f42f91a9ee4369188aea8cc13c1cf4b1e0b"
-lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
@@ -346,7 +315,6 @@ os = "linux"
 [[P4est]]
 arch = "riscv64"
 git-tree-sha1 = "b3801b882908e109ac671c0a113d7dcab6988b4b"
-lazy = true
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
@@ -356,38 +324,34 @@ os = "linux"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.riscv64-linux-gnu-mpi+mpitrampoline.tar.gz"
 [[P4est]]
 arch = "x86_64"
-git-tree-sha1 = "d3e4b55b27a1256c54b15bb2e5980a3a2f28f42c"
-lazy = true
+git-tree-sha1 = "5f64e4dd4c617dd04dfcf8e9373c87732636f993"
 mpi = "mpiabi"
 os = "macos"
 
     [[P4est.download]]
-    sha256 = "9591aae87363617c01800762250fdeacf6cafe55fadf8d10ec0743ca9ac62801"
+    sha256 = "71decc62e8d5b10ff8dfb44fa88633985588e8c91d383029110516e692ab6229"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.x86_64-apple-darwin-mpi+mpiabi.tar.gz"
 [[P4est]]
 arch = "x86_64"
-git-tree-sha1 = "3ed41a902fe21e02b263a1bbba028de09912be0a"
-lazy = true
+git-tree-sha1 = "bdd0f69798a90c329508f289e9f19358910fe49f"
 mpi = "mpich"
 os = "macos"
 
     [[P4est.download]]
-    sha256 = "009139a9c1eb04f5795f0b7df14fc291bc5f1d38039d2b87b4397682a4441dd2"
+    sha256 = "68da81d8dbaf4209d767ad191197f7fef63de35bc6c2d02e2d98537496c8a3cc"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.x86_64-apple-darwin-mpi+mpich.tar.gz"
 [[P4est]]
 arch = "x86_64"
-git-tree-sha1 = "405812c078ce10538a790f299d235fc0012b75d6"
-lazy = true
+git-tree-sha1 = "7a85138463e2ea9143a175ee46d8f33b45b44e6e"
 mpi = "mpitrampoline"
 os = "macos"
 
     [[P4est.download]]
-    sha256 = "9ba83c405770212bbeff2d6f08c60126a6fc74a7f64410edc91533d4ceee0b22"
+    sha256 = "4a9ad81eea4a37cc654b5d07ffb063a34cf5f70f3d3407ff763a8bcf994f37e2"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.x86_64-apple-darwin-mpi+mpitrampoline.tar.gz"
 [[P4est]]
 arch = "x86_64"
 git-tree-sha1 = "4467dbb6d5e79228f2af2e3b33153b430953aaee"
-lazy = true
 libc = "glibc"
 mpi = "mpiabi"
 os = "linux"
@@ -398,7 +362,6 @@ os = "linux"
 [[P4est]]
 arch = "x86_64"
 git-tree-sha1 = "ad625e3203375df881b332058d330538282a3f87"
-lazy = true
 libc = "glibc"
 mpi = "mpich"
 os = "linux"
@@ -409,7 +372,6 @@ os = "linux"
 [[P4est]]
 arch = "x86_64"
 git-tree-sha1 = "891965337062bc55ff9f681e60494c97adef9c0a"
-lazy = true
 libc = "glibc"
 mpi = "mpitrampoline"
 os = "linux"
@@ -420,7 +382,6 @@ os = "linux"
 [[P4est]]
 arch = "x86_64"
 git-tree-sha1 = "ff75cb17d36e0d44353e79ba6a4a27f69891baf8"
-lazy = true
 libc = "musl"
 mpi = "mpiabi"
 os = "linux"
@@ -431,7 +392,6 @@ os = "linux"
 [[P4est]]
 arch = "x86_64"
 git-tree-sha1 = "5fdad5510d942c03ca0730dac4523ed3e3ba56b9"
-lazy = true
 libc = "musl"
 mpi = "mpich"
 os = "linux"
@@ -441,38 +401,34 @@ os = "linux"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.x86_64-linux-musl-mpi+mpich.tar.gz"
 [[P4est]]
 arch = "x86_64"
-git-tree-sha1 = "1b5a68b02377dc2d5795a0ea725ac5e358e8e9f8"
-lazy = true
+git-tree-sha1 = "afbb08861d1b22d1ad5c0e14ff355073387abf9e"
 mpi = "mpiabi"
 os = "freebsd"
 
     [[P4est.download]]
-    sha256 = "7654becd8889cfddcd6261776785518d4179b2ab172fabffcaa0d1e0f5ca57be"
+    sha256 = "2cea51dd628f609a100269aa004565229ac405b29443f66ae520856a03617fd4"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"
 [[P4est]]
 arch = "x86_64"
-git-tree-sha1 = "3907a6c4d2023ef4330d48f36869154da45ee1b6"
-lazy = true
+git-tree-sha1 = "c689404f9a52b18d5674cb19dbb674eee0c0999b"
 mpi = "mpich"
 os = "freebsd"
 
     [[P4est.download]]
-    sha256 = "b2857071492d38f2464581a03b5976196d86d51080c6144594910ce94e6233b2"
+    sha256 = "4022ccf8a93588320dab1272dae8d80e6e8f73ac2120661172e7f769575211aa"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.x86_64-unknown-freebsd-mpi+mpich.tar.gz"
 [[P4est]]
 arch = "x86_64"
-git-tree-sha1 = "51bc912c3f05a93c9f8d1b45ae1abc028aa10e6d"
-lazy = true
+git-tree-sha1 = "9197cfd60875a63496eafa99209ec2df781639df"
 mpi = "mpitrampoline"
 os = "freebsd"
 
     [[P4est.download]]
-    sha256 = "5bfb59c05af460e80a34876dd2ef9d920db97983f6c484b6d4be5534c25dac8f"
+    sha256 = "dfbce40d53aff088eeb2044308891cc0665692c93b447337b017898e092f74ca"
     url = "https://github.com/JuliaBinaryWrappers/P4est_jll.jl/releases/download/P4est-v2.8.10+0/P4est.v2.8.10.x86_64-unknown-freebsd-mpi+mpitrampoline.tar.gz"
 [[P4est]]
 arch = "x86_64"
 git-tree-sha1 = "1dbd5fa4c20c1a9ba9842e1d80842a922d4c9c3e"
-lazy = true
 mpi = "microsoftmpi"
 os = "windows"
 
